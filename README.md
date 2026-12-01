@@ -10,7 +10,7 @@ A single deadpan museum wall card from the year 3026, explaining an ordinary 202
 python3 main.py
 ```
 
-`main.py` (Python 3, no dependencies) writes the single sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). It is fully deterministic: a fixed string, no clock, no randomness, no network — every run writes the same bytes, and it never touches any other file in the output directory.
+`main.py` (Python 3, no dependencies) writes the single sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). It is fully deterministic: a fixed string, no clock, no randomness, no network — every run writes the same bytes, and it never touches any other file in the output directory. Before writing it checks the placard is inside the bounty limit of 1–280 characters and refuses otherwise.
 
 ## The placard
 
